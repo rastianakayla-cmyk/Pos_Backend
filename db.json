@@ -1,0 +1,29 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Laptop",
+      "price": 8000000,
+      "description": "Laptop Gaming"
+    },
+    {
+      "id": "2",
+      "name": "Mouse",
+      "price": 150000,
+      "description": "Mouse Wireless"
+    },
+    {
+      "id": "3",
+      "name": "Keyboard",
+      "price": 300000,
+      "description": "Mechanical Keyboard"
+    },
+    {
+      "id": "4",
+      "name": "Monitor",
+      "price": 2000000,
+      "description": "Monitor 24 inch"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
